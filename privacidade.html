@@ -20,9 +20,11 @@
     <li><b>Google Tarefas:</b> as listas e tarefas, para mostrar, criar e concluir tarefas a pedido do dono.</li>
     <li><b>Gmail (leitura):</b> remetente, assunto, data, trecho e, quando o dono pede, o texto e os anexos de um e-mail, para responder a pedidos como "tenho algum e-mail importante?" ou guardar um anexo no material de estudo. A Edith não apaga, não arquiva e não marca e-mails como lidos.</li>
     <li><b>Gmail (envio):</b> envia um e-mail ou uma resposta em nome do dono somente depois que ele vê o rascunho na tela (destinatário, assunto e texto) e confirma com "sim" ou com o botão Enviar. Ela nunca envia por conta própria nem porque um e-mail recebido pediu.</li>
+    <li><b>Google Drive (leitura):</b> nome, tipo, dono e data dos arquivos e, quando o dono pede, o texto de um arquivo (documentos, planilhas, apresentações, PDF), para responder a pedidos como "o que diz meu plano de estudos?" ou guardar um arquivo no material de estudo. A Edith não apaga, não move e não muda arquivos do dono.</li>
+    <li><b>Google Drive (salvar):</b> quando o dono pede, a Edith salva resumos e arquivos dele numa pasta "Edith" criada por ela no Drive dele. Ela só consegue alterar o que ela mesma criou, e nada é compartilhado com outras pessoas.</li>
     <li><b>Endereço da conta:</b> o e-mail da agenda principal, para mostrar qual conta está conectada e como remetente dos e-mails que o dono manda enviar.</li>
   </ul>
-  <p>Ela não acessa arquivos do Drive, contatos nem outros dados da conta.</p>
+  <p>Ela não acessa contatos nem outros dados da conta.</p>
 
   <h2>Como os dados são usados</h2>
   <p>Os dados servem apenas para as funções que o dono vê na tela da Edith e pede a ela. Não são usados para publicidade, perfis de usuário nem treinamento de modelos de inteligência artificial.</p>
@@ -31,13 +33,14 @@
   <ul>
     <li>A chave de acesso (token) fica só no computador do dono, numa pasta separada do resto do programa.</li>
     <li>Os eventos e tarefas são lidos na hora e mostrados na tela; uma cópia da agenda dos próximos dias fica no computador para a tela abrir sem internet e é apagada ao desconectar. Resumos podem ser anotados nas notas pessoais do dono, também no computador dele.</li>
+    <li>Arquivos do Drive são lidos na hora e não são guardados; o que ela salva fica no Drive do próprio dono, e cada arquivo salvo é anotado no diário dele.</li>
     <li>E-mails são lidos na hora e não são guardados. Um anexo só é gravado no computador quando o dono pede e confirma. Cada e-mail enviado fica anotado no diário pessoal do dono (assunto e destinatário), no computador dele.</li>
     <li>Não existe servidor da Edith na internet: nada é enviado a um banco de dados nosso, porque ele não existe.</li>
   </ul>
 
   <h2>Compartilhamento</h2>
-  <p>Os dados não são vendidos nem compartilhados com ninguém. Exceções, sempre a pedido do próprio dono: quando o dono faz um pedido que envolve a agenda ou os e-mails (por exemplo, "o que eu tenho amanhã?" ou "responde o e-mail da faculdade"), o texto necessário para responder é enviado ao modelo de inteligência artificial que a Edith usa para entender e responder o pedido (Claude, da Anthropic), apenas para gerar aquela resposta. Pedidos que não falam de agenda nem de e-mail não levam esses dados.</p>
-  <p>Se o próprio dono fizer o pedido pelo celular, pelo bot particular dele no Telegram, a resposta (que pode citar eventos ou e-mails) volta para o Telegram dele, onde só ele recebe.</p>
+  <p>Os dados não são vendidos nem compartilhados com ninguém. Exceções, sempre a pedido do próprio dono: quando o dono faz um pedido que envolve a agenda, os e-mails ou o Drive (por exemplo, "o que eu tenho amanhã?", "responde o e-mail da faculdade" ou "lê meu plano de estudos do Drive"), o texto necessário para responder é enviado ao modelo de inteligência artificial que a Edith usa para entender e responder o pedido (Claude, da Anthropic), apenas para gerar aquela resposta. Pedidos que não falam de agenda, e-mail nem Drive não levam esses dados.</p>
+  <p>Se o próprio dono fizer o pedido pelo celular, pelo bot particular dele no Telegram, a resposta (que pode citar eventos, e-mails ou arquivos) volta para o Telegram dele, onde só ele recebe. Se ele mantiver o celular conectado, a Edith também manda a esse mesmo Telegram, uma vez por noite, um resumo do dia que inclui os compromissos de amanhã da agenda; esse resumo é montado no próprio computador, sem passar pelo modelo de inteligência artificial.</p>
 
   <h2>Uso limitado</h2>
   <p>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
