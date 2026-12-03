@@ -10,7 +10,7 @@
 <main>
   <p class="voltar"><a href="index.html">← Edith</a></p>
   <h1>Política de privacidade</h1>
-  <p class="sub">Atualizada em 2 de dezembro de 2026.</p>
+  <p class="sub">Atualizada em 3 de dezembro de 2026.</p>
 
   <p>A Edith é um assistente pessoal que roda só no computador do próprio dono. Esta página explica o que ela faz com os dados da conta Google que o dono conecta a ela.</p>
 
@@ -18,9 +18,11 @@
   <ul>
     <li><b>Google Agenda:</b> a lista de agendas da conta e os eventos (título, horário, local, descrição), para mostrar a agenda e criar ou mudar eventos a pedido do dono.</li>
     <li><b>Google Tarefas:</b> as listas e tarefas, para mostrar, criar e concluir tarefas a pedido do dono.</li>
-    <li><b>Endereço da conta:</b> o e-mail da agenda principal, só para mostrar qual conta está conectada.</li>
+    <li><b>Gmail (leitura):</b> remetente, assunto, data, trecho e, quando o dono pede, o texto e os anexos de um e-mail, para responder a pedidos como "tenho algum e-mail importante?" ou guardar um anexo no material de estudo. A Edith não apaga, não arquiva e não marca e-mails como lidos.</li>
+    <li><b>Gmail (envio):</b> envia um e-mail ou uma resposta em nome do dono somente depois que ele vê o rascunho na tela (destinatário, assunto e texto) e confirma com "sim" ou com o botão Enviar. Ela nunca envia por conta própria nem porque um e-mail recebido pediu.</li>
+    <li><b>Endereço da conta:</b> o e-mail da agenda principal, para mostrar qual conta está conectada e como remetente dos e-mails que o dono manda enviar.</li>
   </ul>
-  <p>Ela não acessa e-mails, arquivos, contatos nem outros dados da conta.</p>
+  <p>Ela não acessa arquivos do Drive, contatos nem outros dados da conta.</p>
 
   <h2>Como os dados são usados</h2>
   <p>Os dados servem apenas para as funções que o dono vê na tela da Edith e pede a ela. Não são usados para publicidade, perfis de usuário nem treinamento de modelos de inteligência artificial.</p>
@@ -28,12 +30,14 @@
   <h2>Onde ficam guardados</h2>
   <ul>
     <li>A chave de acesso (token) fica só no computador do dono, numa pasta separada do resto do programa.</li>
-    <li>Os eventos e tarefas são lidos na hora e mostrados na tela; resumos podem ser anotados nas notas pessoais do dono, também no computador dele.</li>
+    <li>Os eventos e tarefas são lidos na hora e mostrados na tela; uma cópia da agenda dos próximos dias fica no computador para a tela abrir sem internet e é apagada ao desconectar. Resumos podem ser anotados nas notas pessoais do dono, também no computador dele.</li>
+    <li>E-mails são lidos na hora e não são guardados. Um anexo só é gravado no computador quando o dono pede e confirma. Cada e-mail enviado fica anotado no diário pessoal do dono (assunto e destinatário), no computador dele.</li>
     <li>Não existe servidor da Edith na internet: nada é enviado a um banco de dados nosso, porque ele não existe.</li>
   </ul>
 
   <h2>Compartilhamento</h2>
-  <p>Os dados não são vendidos nem compartilhados com ninguém. A única exceção: quando o dono faz um pedido que envolve a agenda (por exemplo, "o que eu tenho amanhã?"), o texto necessário para responder é enviado ao modelo de inteligência artificial que a Edith usa para entender e responder o pedido (Claude, da Anthropic), apenas para gerar aquela resposta.</p>
+  <p>Os dados não são vendidos nem compartilhados com ninguém. Exceções, sempre a pedido do próprio dono: quando o dono faz um pedido que envolve a agenda ou os e-mails (por exemplo, "o que eu tenho amanhã?" ou "responde o e-mail da faculdade"), o texto necessário para responder é enviado ao modelo de inteligência artificial que a Edith usa para entender e responder o pedido (Claude, da Anthropic), apenas para gerar aquela resposta. Pedidos que não falam de agenda nem de e-mail não levam esses dados.</p>
+  <p>Se o próprio dono fizer o pedido pelo celular, pelo bot particular dele no Telegram, a resposta (que pode citar eventos ou e-mails) volta para o Telegram dele, onde só ele recebe.</p>
 
   <h2>Uso limitado</h2>
   <p>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
